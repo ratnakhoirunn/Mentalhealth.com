@@ -1,0 +1,79 @@
+/* Styling untuk profil pengguna */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+h2, h3 {
+    color: green; /* Warna hijau untuk judul utama dan subjudul */
+}
+
+.card-title {
+    font-size: 18px;
+    color: green; /* Warna hijau untuk nama pengguna */
+}
+
+p {
+    font-size: 16px;
+    color: black;
+}
+
+/* Styling untuk tombol */
+.btn-warning {
+    background-color: green;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.btn-warning:hover {
+    background-color: darkgreen;
+    cursor: pointer;
+}
+
+/* Styling untuk tombol hapus akun */
+button[type="submit"] {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button[type="submit"]:hover {
+    background-color: darkred;
+    cursor: pointer;
+}
+
+/* Styling untuk link logout */
+a {
+    font-size: 16px;
+    color: green;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: darkgreen;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    h2, h3 {
+        font-size: 20px;
+    }
+
+    p, .btn-warning, button[type="submit"], a {
+        font-size: 14px;
+    }
+}

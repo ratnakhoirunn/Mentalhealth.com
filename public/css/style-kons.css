@@ -1,0 +1,241 @@
+footer {
+    background-color: #537c5e; /* dark gray background */
+    color: #fff; /* white text color */
+    padding: 20px; /* add some padding to the footer */
+    text-align: center; /* center the text horizontally */
+  }
+  
+  footer .container {
+    max-width: 1200px; /* set a maximum width for the container */
+    margin: 0 auto; /* center the container horizontally */
+    padding: 20px; /* add some padding to the container */
+  }
+  
+  footer h5 {
+    color: #fff; /* white text color for headings */
+    margin-bottom: 10px; /* add some margin below headings */
+  }
+  
+  footer ul {
+    list-style: none; /* remove bullet points from lists */
+    padding: 0; /* remove padding from lists */
+    margin: 0; /* remove margin from lists */
+  }
+  
+  footer li {
+    margin-bottom: 10px; /* add some margin below list items */
+  }
+  
+  footer a {
+    color: #fff; /* white text color for links */
+    text-decoration: none; /* remove underline from links */
+  }
+  
+  footer a:hover {
+    color: #ccc; /* light gray text color on hover */
+  }
+
+/* Add some custom styles to the navbar */
+.navbar {
+  background-color: #6d8b6b; /* green background */
+  padding: 10px; /* add some padding to the navbar */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* add a subtle shadow */
+  }
+
+.navbar-brand {
+  margin-right: 10px; /* add some margin to the right of the logo */
+  }
+  
+  .navbar-brand img {
+    width: 150px; /* increase logo size */
+    height: 150px; /* increase logo size */
+    border-radius: 10%; /* make the logo a circle */
+  }
+  
+  .navbar-nav {
+    margin-left: auto; /* push the nav to the right */
+  }
+  
+  .nav-link {
+    color: #333; /* dark gray text color */
+    text-decoration: none; /* remove underline from links */
+    font-size: 18px; /* increase font size */
+    font-weight: 500; /* make the text bold */
+  }
+  
+  .nav-link:hover {
+    color: #666; /* darker gray text color on hover */
+  }
+  
+  .btn-outline-primary {
+    border-color: #5c79b8; /* blue border color */
+    color: #5c79b8; /* blue text color */
+  }
+  
+  .btn-outline-success {
+    border-color: #5cb85c; /* green border color */
+    color: #5cb85c; /* green text color */
+  }
+  
+  .btn-lg {
+    padding: 15px 30px; /* increase button size */
+    font-size: 18px; /* increase font size */
+  }
+  
+  .ml-auto {
+    margin-left: auto; /* push the button to the right */
+  }
+
+  .nav-tabs {
+    border: none; /* remove border from tabs */
+    margin-bottom: 0; /* remove margin from tabs */
+  }
+  
+  .nav-tabs .nav-link {
+    border: 1px solid #dee2e6; /* add border to tabs */
+    border-radius: 0; /* remove border radius from tabs */
+    padding: 10px 20px; /* increase padding of tabs */
+    font-size: 16px; /* increase font size of tabs */
+    font-weight: 500; /* make the text bold */
+    color: #333; /* dark gray text color */
+    background-color: #fff; /* white background color */
+  }
+  
+  .nav-tabs .nav-link.active {
+    color: #fff; /* white text color for active tab */
+    background-color: #33b74b; /* blue background color for active tab */
+  }
+  
+  .nav-tabs .nav-link:hover {
+    color: #fff; /* white text color on hover */
+    background-color: #5cb85c; /* blue background color on hover */
+  }
+  
+  .nav-tabs .nav-link:focus {
+    box-shadow: none; /* remove box shadow on focus */
+  }
+
+
+/* Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Counselor List Styles */
+
+.counselor-list {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.counselor-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.counselor-list li {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.counselor-list li:last-child {
+  border-bottom: none;
+}
+
+/* Counselor Profile Styles */
+
+.counselor-profile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counselor-profile img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.counselor-profile h3 {
+  margin-top: 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Tabs Styles */
+
+.tabs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs li {
+  margin-right: 20px;
+}
+
+.tabs a {
+  color: #337ab7;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.tabs a:hover {
+  color: #23527c;
+}
+
+.tabs a.active {
+  color: #23527c;
+  border-bottom: 2px solid #23527c;
+}
+
+/* Tab Content Styles */
+
+.tab-content {
+  padding: 20px;
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+.tab-pane ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-pane li {
+  margin-bottom: 10px;
+}
+
+.tab-pane strong {
+  font-weight: bold;
+  margin-right: 10px;
+}
+

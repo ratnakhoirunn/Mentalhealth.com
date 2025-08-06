@@ -1,0 +1,112 @@
+
+/* Add some custom styles to the navbar */
+.navbar {
+    background-color: #ffffff; /* green background */
+    padding: 10px; /* add some padding to the navbar */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* add a subtle shadow */
+  }
+
+  .navbar-brand {
+    margin-right: 100px; /* add some margin to the right of the logo */
+  }
+  
+  .navbar-brand img {
+    width: 280px; /* increase logo size */
+    height: 50px; /* increase logo size */
+    border-radius: 10%; /* make the logo a circle */
+  }
+  
+  .navbar-nav {
+    margin-left: auto; /* push the nav to the right */
+  }
+  
+  .nav-link {
+    color: #3e3e3e; /* dark gray text color */
+    text-decoration: none; /* remove underline from links */
+    font-size: 15px; /* increase font size */
+    font-weight: 500; /* make the text bold */
+  }
+  
+  .nav-link:hover {
+    color: #5e5e5e; /* darker gray text color on hover */
+  }
+  
+  .btn-outline-primary {
+    border-color: #5c79b8; /* blue border color */
+    color: #2a2aaf; /* blue text color */
+  }
+  
+  .btn-outline-success {
+    border-color: #5cb85c; /* green border color */
+    color: #009d15; /* green text color */
+  }
+  
+  .btn-lg {
+    padding: 15px 30px; /* increase button size */
+    font-size: 18px; /* increase font size */
+  }
+  
+  .ml-auto {
+    margin-left: auto; /* push the button to the right */
+  }
+
+  .nav-tabs {
+    border: none; /* remove border from tabs */
+    margin-bottom: 0; /* remove margin from tabs */
+  }
+  
+  .nav-tabs .nav-link {
+    border: 1px solid #dee2e6; /* add border to tabs */
+    border-radius: 0; /* remove border radius from tabs */
+    padding: 10px 20px; /* increase padding of tabs */
+    font-size: 16px; /* increase font size of tabs */
+    font-weight: 500; /* make the text bold */
+    color: #333; /* dark gray text color */
+    background-color: #ffffff; /* white background color */
+  }
+  
+  .nav-tabs .nav-link.active {
+    color: #fff; /* white text color for active tab */
+    background-color: #537c5e; /* green background color for active tab */
+  }
+  
+  .nav-tabs .nav-link:hover {
+    color: #fff; /* white text color on hover */
+    background-color: #5cb85c; /* green background color on hover */
+  }
+  
+  .nav-tabs .nav-link:focus {
+    box-shadow: none; /* remove box shadow on focus */
+  }
+  about us
+  .about-us {
+    background-color: #f7f7f7;
+    padding: 40px;
+  }
+  
+  .about-us h2 {
+    margin-top: 0;
+  }
+  
+  .about-us ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .about-us ul li {
+    margin-bottom: 20px;
+  }
+  
+  .about-us ul li img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+.title {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  }

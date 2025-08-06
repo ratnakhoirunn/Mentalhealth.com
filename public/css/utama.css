@@ -1,0 +1,745 @@
+
+  konseler
+  /* Counselor List Styles */
+.counselor-list {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.counselor-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.counselor-list li {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.counselor-list li:last-child {
+  border-bottom: none;
+}
+
+/* Counselor Profile Styles */
+
+.counselor-profile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counselor-profile img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.counselor-profile h3 {
+  margin-top: 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Tabs Styles */
+
+.tabs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #d12e2e;
+}
+
+.tabs li {
+  margin-right: 20px;
+}
+
+.tabs a {
+  color: #337ab7;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.tabs a:hover {
+  color: #23527c;
+}
+
+.tabs a.active {
+  color: #23527c;
+  border-bottom: 2px solid #23527c;
+}
+
+/* Tab Content Styles */
+
+.tab-content {
+  padding: 20px;
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+.tab-pane ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-pane li {
+  margin-bottom: 10px;
+}
+
+.tab-pane strong {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+
+
+artikel
+  .artikel-container {
+    padding: 20px;
+  }
+  
+  .artikel .card {
+    padding: 15px;
+    margin: 15px;
+    height: 90%;
+    background-color:#ffffff;
+
+  }
+  
+  .artikel .card img {
+    width: 100%;
+    max-height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 5px;
+  }
+  
+  .artikel .card-body {
+    padding: 5px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+  .artikel .card-text {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+  }
+  .artikel .card-body h5{
+    color: #0f641c;
+  }
+  
+  .artikel .btn {
+    background-color:#0f641c;
+    color: #ffffff;
+    padding: 10px;
+    margin: 20px;
+    border: navy;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .artikel-btn:hover {
+    background-color: #23527c;
+  }
+
+  about us
+  .about-us {
+    background-color: #f7f7f7;
+    padding: 40px;
+  }
+  
+  .about-us h2 {
+    margin-top: 0;
+  }
+  
+  .about-us ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .about-us ul li {
+    margin-bottom: 20px;
+  }
+  
+  .about-us ul li img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+  }
+
+  /* Konseling Individu */
+.calendar-container {
+  width: 50%;
+  margin: 20px auto;
+  margin-top: 50px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.calendar {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.calendar th, .calendar td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.book-button {
+  background-color: #33b75b;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.book-button:hover {
+  background-color: #33b75b;
+}
+.contact-info {
+    width: 80%;
+    align-items: center;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .label {
+    font-weight: bold;
+    margin-right: 10px;
+  }
+  
+  .value {
+    font-size: 16px;
+    color: #337ab7;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  li {
+    margin-bottom: 10px;
+  }
+
+  /* Beranda */
+.titlee {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.card-containerr {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.cardd {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  width: 30%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.judulhighlightt h1{
+  display: flex;
+  flex-direction: row;
+  color: #33b75b;
+  justify-content: center;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bolder;
+}
+
+.highlightt .card{
+  padding: 20px;
+  border-style:double;
+}
+.highlightt .card img{
+  border-radius: 5%;
+  max-width: 100%;
+}
+
+.cardd i {
+  font-size: 48px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.cardd h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cardd p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aspek-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 190px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .icon {
+    font-size: 24px;
+    margin-bottom: 10px;
+    align-items: center;
+  }
+   .card i {
+    align-items: center;
+  }
+.konten .card{
+  border-image: 22rem;
+}
+.aspek-container {
+  justify-content: center;
+  margin-left: 10%;
+}
+.aspek-card{
+  justify-content: center;
+  padding: 10px;
+  margin: 20px;
+}
+
+footer {
+    background-color: #537c5e; /* dark gray background */
+    padding: 20px; /* Gunakan padding yang sudah digabungkan */
+    text-align: center; /* center the text horizontally */
+    color: whitesmoke;
+}
+/* Pastikan ini ada untuk memperbaiki masalah "gantung" */
+/* Anda perlu menerapkan CSS sticky footer di body */
+
+footer .card-img {
+    width: 15rem;
+}
+
+footer h5 {
+    color: #b0f2a1; /* white text color for headings */
+    margin-bottom: 10px; /* add some margin below headings */
+    margin-top: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+}
+
+footer ul {
+    list-style: none; /* remove bullet points from lists */
+    padding: 0; /* remove padding from lists */
+    margin: 0; /* remove margin from lists */
+}
+
+/* Pastikan ini tidak bertentangan dengan link */
+/* Jika Anda ingin list item berwarna hitam, hapus aturan a di bawahnya */
+footer li.a {
+    margin-bottom: 10px; /* add some margin below list items */
+    color: #000000; /* Ini akan bertentangan dengan a, jadi lebih baik dihapus */
+}
+
+footer a {
+    color: #ffffff; /* white text color for links */
+    text-decoration: none; /* remove underline from links */
+}
+
+footer a:hover {
+    color: #b0f2a1; /* light gray text color on hover */
+}
+.nav-link {
+  color: #333; /* dark gray text color */
+  text-decoration: none; /* remove underline from links */
+  font-size: 18px; /* increase font size */
+  font-weight: 500; /* make the text bold */
+}
+
+.nav-tabs {
+  border: none; /* remove border from tabs */
+  margin-bottom: 0; /* remove margin from tabs */
+}
+
+.nav-tabs .nav-link {
+  border: 1px solid #dee2e6; /* add border to tabs */
+  border-radius: 0; /* remove border radius from tabs */
+  padding: 10px 20px; /* increase padding of tabs */
+  font-size: 16px; /* increase font size of tabs */
+  font-weight: 500; /* make the text bold */
+  color: #333; /* dark gray text color */
+  background-color: #fff; /* white background color */
+}
+
+.nav-tabs .nav-link.active {
+  color: #fff; /* white text color for active tab */
+  background-color: #33b74b; /* green background color for active tab */
+}
+
+.nav-tabs .nav-link:hover {
+  color: #fff; /* white text color on hover */
+  background-color: #5cb85c; /* green background color on hover */
+}
+
+.nav-tabs .nav-link:focus {
+  box-shadow: none; /* remove box shadow on focus */
+}
+/* Add some custom styles to the navbar */
+.navbar {
+  background-color: #6d8b6b; /* green background */
+  padding: 10px; /* add some padding to the navbar */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* add a subtle shadow */
+  }
+
+.navbar-brand {
+  margin-right: 10px; /* add some margin to the right of the logo */
+  }
+  
+  .navbar-brand img {
+    width: 150px; /* increase logo size */
+    height: 150px; /* increase logo size */
+    border-radius: 10%; /* make the logo a circle */
+  }
+  
+  .navbar-nav {
+    margin-left: auto; /* push the nav to the right */
+  }
+  
+  .nav-link {
+    color: #333; /* dark gray text color */
+    text-decoration: none; /* remove underline from links */
+    font-size: 18px; /* increase font size */
+    font-weight: 500; /* make the text bold */
+  }
+  
+  .nav-link:hover {
+    color: #666; /* darker gray text color on hover */
+  }
+  
+  .btn-outline-primary {
+    border-color: #5c79b8; /* blue border color */
+    color: #5c79b8; /* blue text color */
+  }
+  
+  .btn-outline-success {
+    border-color: #5cb85c; /* green border color */
+    color: #5cb85c; /* green text color */
+  }
+  
+  .btn-lg {
+    padding: 15px 30px; /* increase button size */
+    font-size: 18px; /* increase font size */
+  }
+  
+  .ml-auto {
+    margin-left: auto; /* push the button to the right */
+  }
+
+  .nav-tabs {
+    border: none; /* remove border from tabs */
+    margin-bottom: 0; /* remove margin from tabs */
+  }
+  
+  .nav-tabs .nav-link {
+    border: 1px solid #dee2e6; /* add border to tabs */
+    border-radius: 0; /* remove border radius from tabs */
+    padding: 10px 20px; /* increase padding of tabs */
+    font-size: 16px; /* increase font size of tabs */
+    font-weight: 500; /* make the text bold */
+    color: #333; /* dark gray text color */
+    background-color: #fff; /* white background color */
+  }
+  
+  .nav-tabs .nav-link.active {
+    color: #fff; /* white text color for active tab */
+    background-color: #33b74b; /* blue background color for active tab */
+  }
+  
+  .nav-tabs .nav-link:hover {
+    color: #fff; /* white text color on hover */
+    background-color: #5cb85c; /* blue background color on hover */
+  }
+  
+  .nav-tabs .nav-link:focus {
+    box-shadow: none; /* remove box shadow on focus */
+  }
+
+
+/* Global Styles */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Counselor List Styles */
+
+.counselor-list {
+  margin: 40px auto;
+  max-width: 800px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.counselor-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.counselor-list li {
+  margin-bottom: 20px;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.counselor-list li:last-child {
+  border-bottom: none;
+}
+
+/* Counselor Profile Styles */
+
+.counselor-profile {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.counselor-profile img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.counselor-profile h3 {
+  margin-top: 0;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+/* Tabs Styles */
+
+.tabs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+
+.tabs li {
+  margin-right: 20px;
+}
+
+.tabs a {
+  color: #337ab7;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.tabs a:hover {
+  color: #23527c;
+}
+
+.tabs a.active {
+  color: #23527c;
+  border-bottom: 2px solid #23527c;
+}
+
+/* Tab Content Styles */
+
+.tab-content {
+  padding: 20px;
+}
+
+.tab-pane {
+  display: none;
+}
+
+.tab-pane.active {
+  display: block;
+}
+
+.tab-pane ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tab-pane li {
+  margin-bottom: 10px;
+}
+
+.tab-pane strong {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+
+.containerr {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.titlee {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.card-containerr {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.cardd {
+  background-color: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  width: 30%;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cardd i {
+  font-size: 48px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.cardd h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.cardd p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aspek-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    width: 190px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .icon {
+    font-size: 24px;
+    margin-bottom: 10px;
+    align-items: center;
+  }
+.card i {
+  align-items: center;
+}
+.highlightt .card{
+  margin: 20px;
+ }
+.highlightt .judulhighlightt{
+  font-family:'Times New Roman', Times, serif;
+  font-size: larger;
+  font-weight: bolder;
+color: #083f37;
+}
+.pelatihancard .card{
+  margin: 15px;
+}
+
+.carousel-inner img{
+  border-radius: 20%;
+}
+
+.judultracker h1{
+  display: flex;
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.pelatihancard .card{
+  height: 90%;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 5%;
+}
+.pelatihancard .card img{
+  max-width: 100%;
+  max-height: 150px;
+  border-radius: 5%;
+}
+.pelatihancard .card .card-body h5{
+  font-weight: bolder;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  color: #0f641c;
+}
+
+.konten .card img{
+  max-width: 100%;
+  justify-content: center;
+}
+
+.Komunitas .card{
+  max-width: 100%;
+  max-height: 2000px;
+  padding: 20px;
+}
+.Komunitas .card img{
+  max-height: 90%;
+}
+.Komunitas .card .card-body a{
+  color: #ffffff;
+  background-color: #33b75b;
+  border-style: none;
+}
+
